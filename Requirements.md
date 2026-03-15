@@ -1,7 +1,7 @@
 This project is a partial implentation of the Smart Library Management System.  The systems main functions focuses on book borrowing, returning, reserving and basic librarian book management. The purpose of this system is to help manage library books efficiently while showing key Object-Oriented Programming concepts. 
 
 The system will include the following user roles:
-* Member
+* User
 * Librarian
 * Administrator
 
@@ -21,10 +21,10 @@ The system will allow:
 
 
 ### FUNCTIONAL REQUIREMENTS 
-## Member Functions:
+## User Functions:
 
-The system will allow members to:
-* to create an account and a profile.
+The system will allow users to:
+* to log into an account.
 
 * view borrowing inforamtion, including:
   -books currently borrowed 
@@ -43,9 +43,9 @@ The system will allow members to:
 
 * borrow a book if:
   -the book is available 
-  -the member has not reached the borrowing limit 
+  -the user has not reached the borrowing limit 
 
-* prevent members from borrowing more than 5 books at a time.
+* prevent users from borrowing more than 5 books at a time.
 
 * return a borrowed book.
 
@@ -61,6 +61,9 @@ The system will allow members to:
 ## Librarian Functions:
 
 The system will allow librarians to:
+
+* login into an account. 
+
 * manage book records.
 
 * add a new book to the system.
@@ -69,7 +72,7 @@ The system will allow librarians to:
 
 * remove a book from the system.
 
-* process book borrowing requests.
+* handle book borrowing requests.
 
 * generate simple reports
 
@@ -79,13 +82,15 @@ The system will allow librarians to:
 ## Administor Functions:
 
 The system will allow administors to:
+* login into an account.
+
 * create, update, and manage member accounts.
 
 * create, update, and manage librarian accounts.
 
 * define library rules, such as maximum borrowing limits.
 
-* define late return penalties
+* create late return penalties
 
 ## System Functions:
 
@@ -93,13 +98,13 @@ The system will:
 * automatically update the status of each book; whether it being:
   -available 
   -borrowed
-  -reversed
+  -reserved
 
 * assign a due date when a book is borrowed
 
-* udate a book's status when it is returned.
+* update a book's status when it is returned.
 
-* udate a book's status when it is reversed
+* update a book's status when it is reserved
 
 * provide different functions depending on whether the user is a member, librarian, or administrator.
 
@@ -137,11 +142,11 @@ The system should:
 
 * only allow authorized users to access their functions.
 
-* should protect user information frm unauthorized access.
+* should protect user information from unauthorized access.
 
 * writtten in indivual parts so that it can be updated easily.
 
-* the code should be easy to read, understand, and maintain.
+* the code should be easy to read and maintain.
 
 * designed so that more features can be added in the future.
 
