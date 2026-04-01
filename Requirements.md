@@ -4,6 +4,8 @@ The system will include the following user roles:
 * User
 * Librarian
 * Administrator
+* Book
+* Library 
 
 The system will allow:
 * Book seraching
