@@ -1,1 +1,2 @@
-[Test Strategy.pdf](https://github.com/user-attachments/files/26452342/Test.Strategy.pdf)
+![Test Strategy](https://github.com/user-attachments/assets/70e95941-4c68-4ecd-b615-d2e468da7527)
+
