@@ -8,4 +8,8 @@ This class diagram shows the main parts of the partial Smart Library Management 
 
 ## How They are Lnked 
 
-The classes are linked based on the roles each of them plays in the library system. The administrator is linked to library because it controls it and set the rules for it run, which the library to operate off of those rules. 
+* The Administor class is in charge of the whole Library System.
+* The Library class employs the Librarian class. 
+* Librarian is responsible for managing the Book class. 
+* The Library system also has the User class which is responsible borrowing and reserving books.
+* Both the Librarian class and User class interact with Books, just using them in different ways. 
