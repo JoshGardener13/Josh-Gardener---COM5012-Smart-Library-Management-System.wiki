@@ -22,8 +22,8 @@ The system will allow:
 * Notifications
 
 
-## FUNCTIONAL REQUIREMENTS 
-### User Functions:
+# FUNCTIONAL REQUIREMENTS 
+## User Functions:
 
 The system will allow users to:
 * to log into an account.
@@ -122,6 +122,7 @@ The system will:
   -author
   -status
   -due date
+
 
 
 
