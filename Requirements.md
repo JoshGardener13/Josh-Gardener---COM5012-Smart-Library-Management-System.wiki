@@ -1,6 +1,6 @@
 This project is a partial implentation of the Smart Library Management System.  The systems main functions focuses on book borrowing, returning, reserving and basic librarian book management. The purpose of this system is to help manage library books efficiently while showing key Object-Oriented Programming concepts. 
 
-The system will include the following user roles:
+The system will include the following roles:
 * User
 * Librarian
 * Administrator
@@ -62,7 +62,7 @@ The system will allow users to:
 
 ## Librarian Functions:
 
-The system will allow librarians to:
+The system will allow the librarian to:
 
 * login into an account. 
 
@@ -83,7 +83,7 @@ The system will allow librarians to:
 
 ## Administor Functions:
 
-The system will allow administors to:
+The system will allow the administor to:
 * login into an account.
 
 * create, update, and manage member accounts.
